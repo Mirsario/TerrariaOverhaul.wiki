@@ -21,3 +21,6 @@ Most combat options are able to be cancelled with a dodgeroll, including some we
 
 # Wall Jumps
 `#TODO`
+
+# Bunnyhopping
+`#TODO`
