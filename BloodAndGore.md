@@ -10,7 +10,7 @@
 - Gore collides with slopes, fixing a generally annoying vanilla bug.
 - Gore now floats on water.
 
-== History ==
+# History
 - **1.1.2**: Gore optimizations.
 - **1.1**: particle improvements, interaction with water added.
 - **1.0**: Feature introduced.
