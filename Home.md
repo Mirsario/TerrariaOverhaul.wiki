@@ -1,7 +1,7 @@
 # Terraria Overhaul Wiki
 
 <p align="center">
-	<img src="https://github.com/Mirsario/TerrariaOverhaul/blob/dev/Content/Menus/Logo.png?raw=true"/>
+	<img src="https://mirsar.io/Pages/Projects/_Images/TerrariaOverhaul.png"/>
 </p>
 
 Welcome to the wiki of **Terraria Overhaul**, a large mod for [Terraria](https://terraria.wiki.gg) that focuses on increasing overall enjoyment of the game, via improving aspects such as: combat looks, feel, & mechanics, movement, camera, ambience, and even the entire soundtrack.
