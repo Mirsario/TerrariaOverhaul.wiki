@@ -3,7 +3,7 @@
 **[[Terraria Overhaul|Home]]** has completely revamped blood and gore to dramatically improve satisfaction from all combat.
 
 # Decal System
-The decal system allows blood, gel, and similar particles, to leave semi-permanent marks on top of blocks and the game's world, allowing>
+The decal system allows blood, gel, and similar particles, to leave semi-permanent marks on top of blocks and the game's world, allowing players to literally "paint the town red" during battles. Decals, as well as gibs, can be cleaned up by using a [[Mop]].
 
 # Gibs
 Gore & similar clutter:
