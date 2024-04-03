@@ -15,7 +15,8 @@ Please help out by migrating contents of [the old wiki](https://terrariamods.fan
 
 # Features
 
- | • [[General Changes|GeneralChanges]] | • [[Movement]] | • [[Difficulty Levels|DifficultyLevels]] | • [[Ambience]]
- | • [[Melee Combat|Melee]] | • [[Archery Combat|Archery]] | • [[Gun Combat|Guns]] | • [[Magic Combat|Magic]]
- | • [[Dodgerolls]] | • [[Enemy Overhauls|Enemies]] | • [[Banner Rework|Banners]] | • [[Blood and Gore|BloodAndGore]]
- | • [[Visuals]] | • [[Content]] | • [[Music]]
+| • [[General Changes\|GeneralChanges]] | • [[Movement]] | • [[Difficulty Levels\|DifficultyLevels]] | • [[Ambience]] |
+| --- | --- | --- | --- |
+| • [[Melee Combat\|Melee]] | • [[Archery Combat\|Archery]] | • [[Gun Combat\|Guns]] | • [[Magic Combat\|Magic]] |
+| • [[Dodgerolls]] | • [[Enemy Overhauls\|Enemies]] | • [[Banner Rework\|Banners]] | • [[Blood and Gore\|BloodAndGore]] |
+| • [[Visuals]] | • [[Content]] | • [[Music]] |
