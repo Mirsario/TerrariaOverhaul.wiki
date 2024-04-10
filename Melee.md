@@ -10,7 +10,7 @@
   Melee weapons' dealt damage is now affected by the player's speed, rewarding active movement and discouraging staying still. It's recommended to combine attacks with dash-like accessories, as well as utilize jumping and gravity's benefits. The maximum damage multiplier possible to receive from movement is `x2.0`.
 
 - ### Power Attacks
-  Melee weapons that didn't already have an alternate attack can now perform **Power Attacks** via the alternate use button (right click). Power attacks take a short period of time to charge, but result in increased damage. It is best to perform them when approaching enemies, as charging them while enemies are close may result in taking damage. However, the charge can always be cancelled with a [[dodgeroll|Movement#Dodgerolls]].
+  Melee weapons that didn't already have an alternate attack can now perform **Power Attacks** via the alternate use button (right click). Power attacks take a short period of time to charge (depending on the weapon's base speed), but result in increased damage (fixed `x1.5` multiplier). It is best to perform them when approaching enemies, as charging them while enemies are close may result in taking damage. However, the charge can always be cancelled with a [[dodgeroll|Movement#Dodgerolls]].
 
 - ### Attack Aiming
   Melee weapons can now be aimed at 360 degrees of precision, allowing players to hit enemies directly above and below them.
