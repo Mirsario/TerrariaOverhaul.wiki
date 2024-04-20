@@ -12,7 +12,7 @@ Overhaul rebalances the game's game modes, aiming to turn them into actual "skil
 - **I Am Cthulhu Incarnate** `(Master) `
   > Extreme punishment and new rewards (For the truly ruthless)
 ## Current Changes
-Many values are equalized around `Expert`, while damage to player is slightly increased on `Expert` & `Master`.
+Many values are equalized around `Expert`, while damage to player is slightly increased on `Normal` & `Master`.
 
 | Vanilla Name<br>Overhaul Name | Normal<br>I'm Too Young To Mine | Expert<br>Turn Me Undead | Master<br>I Am Cthulhu Incarnate |
 | ----------------------------- | ------------------------------- | ------------------------ | -------------------------------- |
