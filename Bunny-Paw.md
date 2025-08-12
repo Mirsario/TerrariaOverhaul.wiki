@@ -4,7 +4,7 @@
 | --- | --- |
 | Sprite | (Place Holder) |
 | Type | **Accessory** |
-| Tooltip | "Increases bunnyhops' speed boost with every successful consequent jump, Combine  bunnyhops with dodgerolls for even higher multipliers, Right click on item to toggle aduio cues" |
+| Tooltip | "Increases bunnyhops' speed boost with every successful consequent jump, Combine  bunnyhops with dodgerolls for even higher multipliers, Right click on item to toggle audio cues" |
 | Sell Price | **1 silver** |
 
 The Bunny Paw is a special accessory that can unlock fast movement using [Bunnyhopping](https://github.com/Mirsario/TerrariaOverhaul/wiki/Movement).
