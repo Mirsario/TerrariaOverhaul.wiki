@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Sprite | ![](https://raw.githubusercontent.com/Mirsario/TerrariaOverhaul/dev/Content/Items/Tools/Mop.png) |
+| Sprite | ![](https://raw.githubusercontent.com/Mirsario/TerrariaOverhaul/dev/Content/Decals/Mop.png) |
 | Damage | **5** (Melee) |
 | Knockback | **5** (Average) |
 | Critical Chance | **4%** |
